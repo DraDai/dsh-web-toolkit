@@ -1,6 +1,6 @@
 {
   "name": "@dradai/dsh-web-toolkit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Close, restart, and check for updates on DSH Web through three independently toggleable components.",
   "license": "MIT",
   "keywords": [

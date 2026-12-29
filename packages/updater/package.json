@@ -1,6 +1,6 @@
 {
   "name": "@dradai/dsh-web-toolkit-updater",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Check for newer DSH RC releases and update DSH Web from Settings.",
   "license": "MIT",
   "keywords": [
