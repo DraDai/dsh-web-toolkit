@@ -2,7 +2,7 @@
 
 [English](README.md) | 中文
 
-[![DSH](https://img.shields.io/badge/DSH-0.3.0--rc.2%20%7C%200.4.0--rc.1-4d6bfe?style=flat-square)](https://github.com/deepseek-ai/deepseek-harness)
+[![DSH](https://img.shields.io/badge/DSH-0.3.0--rc.2%20%7C%200.4.0--rc.1%20%7C%200.4.1--alpha.1-4d6bfe?style=flat-square)](https://github.com/deepseek-ai/deepseek-harness)
 
 一个 DeepSeek Harness 组合包插件，为 DSH Web 提供三个可独立启停的组件：关闭 DSH Web、重启 DSH Web 与检查更新。
 
@@ -10,8 +10,8 @@
 
 | 项目 | 值 |
 |---|---|
-| DSH（`engines.dsh`） | `^0.3.0-rc.2 \|\| ^0.4.0-rc.1` |
-| 已验证 DSH | `0.3.0-rc.2`、`0.4.0-rc.1` |
+| DSH（`engines.dsh`） | `^0.3.0-rc.2 \|\| ^0.4.0-rc.1 \|\| ^0.4.1-alpha.1` |
+| 已验证 DSH | `0.3.0-rc.2`、`0.4.0-rc.1`、`0.4.0-rc.2`、`0.4.1-alpha.1` |
 | Node.js | 24 |
 
 ## 功能截图

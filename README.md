@@ -2,7 +2,7 @@
 
 English | [中文](README.zh.md)
 
-[![DSH](https://img.shields.io/badge/DSH-0.3.0--rc.2%20%7C%200.4.0--rc.1-4d6bfe?style=flat-square)](https://github.com/deepseek-ai/deepseek-harness)
+[![DSH](https://img.shields.io/badge/DSH-0.3.0--rc.2%20%7C%200.4.0--rc.1%20%7C%200.4.1--alpha.1-4d6bfe?style=flat-square)](https://github.com/deepseek-ai/deepseek-harness)
 
 A DeepSeek Harness bundle that provides three independently toggleable components for DSH Web: Close DSH Web, Restart DSH Web, and Check for updates.
 
@@ -10,8 +10,8 @@ A DeepSeek Harness bundle that provides three independently toggleable component
 
 | Item | Value |
 |---|---|
-| DSH (`engines.dsh`) | `^0.3.0-rc.2 \|\| ^0.4.0-rc.1` |
-| Verified DSH | `0.3.0-rc.2`, `0.4.0-rc.1` |
+| DSH (`engines.dsh`) | `^0.3.0-rc.2 \|\| ^0.4.0-rc.1 \|\| ^0.4.1-alpha.1` |
+| Verified DSH | `0.3.0-rc.2`, `0.4.0-rc.1`, `0.4.0-rc.2`, `0.4.1-alpha.1` |
 | Node.js | 24 |
 
 ## Screenshots
