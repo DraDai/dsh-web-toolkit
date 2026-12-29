@@ -28,8 +28,15 @@ function readState(stateFile) {
   }
 }
 
-function isRunning(state) {
-  return state?.status === 'running' && Date.now() - Date.parse(state.startedAt ?? 0) < RUNNING_TTL_MS
+export function isRunningState(state, now = Date.now()) {
+  return state?.status === 'running' && now - Date.parse(state.startedAt ?? 0) < RUNNING_TTL_MS
+}
+
+/** Report a stale running state as expired so clients do not show a phantom update. */
+export function effectiveUpdateState(state, now = Date.now()) {
+  if (!state || typeof state !== 'object') return state
+  if (state.status === 'running' && !isRunningState(state, now)) return { ...state, status: 'expired' }
+  return state
 }
 
 export function applyUpdater(ctx) {
@@ -123,8 +130,9 @@ export function applyUpdater(ctx) {
         methodNotAllowed(res, 'GET, HEAD')
         return
       }
-      const state = readState(paths.stateFile)
-      const running = isRunning(state)
+      const stored = readState(paths.stateFile)
+      const running = isRunningState(stored)
+      const state = effectiveUpdateState(stored)
       sendJson(res, 200, {
         ok: true,
         bootId: BOOT_ID,
@@ -181,7 +189,7 @@ export function applyUpdater(ctx) {
         return
       }
       const state = readState(paths.stateFile)
-      if (updatePending || isRunning(state)) {
+      if (updatePending || isRunningState(state)) {
         sendJson(res, 202, { ok: true, mode: 'pending', alreadyRunning: true })
         return
       }

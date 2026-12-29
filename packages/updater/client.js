@@ -255,7 +255,7 @@ window.__ModuleLoader__.load({
               if (disposed) return
               state.version = data.version ?? null
               state.available = data.lastCheck?.hasUpdate ? data.lastCheck.latest : null
-              if (data.updateInProgress || data.state?.status === 'running') {
+              if (data.updateInProgress) {
                 state.updating = true
                 state.message = fmt(label('statusRunning'), { step: data.state?.step ?? 'updating' })
                 render()
