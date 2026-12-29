@@ -18,23 +18,23 @@ A DeepSeek Harness bundle that provides three independently toggleable component
 
 **Three independent components** — each has its own title, description, and icon in Plugins:
 
-![Components](docs/screenshots/components.png)
+![Components](docs/screenshots/en/components.png)
 
 **Account menu** — Restart above Sign out and Close DSH Web below it:
 
-![Account menu](docs/screenshots/account-menu.png)
+![Account menu](docs/screenshots/en/account-menu.png)
 
 **Close DSH Web** — confirmation dialog and the closed state:
 
-![Close confirmation](docs/screenshots/close-confirm.png)
+![Close confirmation](docs/screenshots/en/close-confirm.png)
 
-![Closed](docs/screenshots/closed.png)
+![Closed](docs/screenshots/en/closed.png)
 
 **Check for updates** — button beside Current version and the result after upgrading with an incompatible plugin skipped:
 
-![Update available](docs/screenshots/update-available.png)
+![Update available](docs/screenshots/en/update-available.png)
 
-![Update done](docs/screenshots/update-done.png)
+![Update done](docs/screenshots/en/update-done.png)
 
 ## Installation
 
