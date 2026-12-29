@@ -1,6 +1,6 @@
 {
   "name": "@dradai/dsh-web-toolkit-close",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Close DSH Web from the account menu.",
   "license": "MIT",
   "keywords": [
