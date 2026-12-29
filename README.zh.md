@@ -14,6 +14,28 @@
 | 已验证 DSH | `0.3.0-rc.2`、`0.4.0-rc.1` |
 | Node.js | 24 |
 
+## 功能截图
+
+**三个独立组件**——在插件详情页各自拥有标题、说明与图标：
+
+![独立组件](docs/screenshots/components.png)
+
+**账号菜单**——重启在退出登录上方，关闭 DSH Web 在下方：
+
+![账号菜单](docs/screenshots/account-menu.png)
+
+**关闭 DSH Web**——确认弹窗与关闭完成提示：
+
+![关闭确认](docs/screenshots/close-confirm.png)
+
+![已关闭](docs/screenshots/closed.png)
+
+**检查更新**——当前版本同行右侧按钮，以及升级完成（不兼容插件保持停用）：
+
+![发现更新](docs/screenshots/update-available.png)
+
+![更新完成](docs/screenshots/update-done.png)
+
 ## 安装
 
 从 GitHub 安装：

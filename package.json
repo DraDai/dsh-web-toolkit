@@ -27,7 +27,8 @@
     "icon.svg",
     "README.md",
     "README.zh.md",
-    "LICENSE"
+    "LICENSE",
+    "docs/screenshots"
   ],
   "scripts": {
     "test": "node --test",
