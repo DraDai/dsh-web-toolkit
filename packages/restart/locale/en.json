@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Restart DSH Web",
+    "description": "Adds Restart to the account menu between Feedback and Sign out; restarts the DSH Web host and reloads the page once ready."
+  }
+}

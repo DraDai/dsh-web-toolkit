@@ -1,0 +1,52 @@
+{
+  "name": "@dradai/dsh-web-toolkit-updater",
+  "version": "1.0.0",
+  "description": "Check for newer DSH RC releases and update DSH Web from Settings.",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "update"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "locale/*.json",
+    "icon.svg",
+    "LICENSE",
+    "updater.js",
+    "lib/*.js"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2 || ^0.4.0-rc.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DraDai/dsh-web-toolkit.git",
+    "directory": "packages/updater"
+  },
+  "homepage": "https://github.com/DraDai/dsh-web-toolkit#readme",
+  "bugs": {
+    "url": "https://github.com/DraDai/dsh-web-toolkit/issues"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

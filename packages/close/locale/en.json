@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Close DSH Web",
+    "description": "Adds Close DSH Web below Sign out in the account menu; after confirmation it stops the DSH Web service or exits the host process."
+  }
+}

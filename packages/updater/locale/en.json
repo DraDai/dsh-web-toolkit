@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Check for updates",
+    "description": "Adds a Check for updates button on the right of the Current version row in Settings; finds newer RC builds and updates DSH Web with per-component plugin restore."
+  }
+}

@@ -1,0 +1,7 @@
+- insert:
+    - id: web-close
+      name: '@dradai/dsh-web-toolkit-close'
+    - id: web-restart
+      name: '@dradai/dsh-web-toolkit-restart'
+    - id: web-updater
+      name: '@dradai/dsh-web-toolkit-updater'

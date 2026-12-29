@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH Web 工具集",
+    "description": "在账号菜单和设置页提供关闭 DSH Web、重启与检查更新三个可独立启停的组件。"
+  }
+}

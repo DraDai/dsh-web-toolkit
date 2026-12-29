@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "关闭 DSH Web",
+    "description": "在账号菜单「退出登录」下方添加「关闭 DSH Web」项；确认后停止 DSH Web 服务或退出宿主进程。"
+  }
+}

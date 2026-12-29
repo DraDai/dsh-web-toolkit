@@ -1,0 +1,53 @@
+{
+  "name": "@dradai/dsh-web-toolkit-restart",
+  "version": "1.0.0",
+  "description": "Restart DSH Web from the account menu.",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "restart"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "http.js",
+    "process-control.js",
+    "respawn-helper.js",
+    "locale/*.json",
+    "icon.svg",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2 || ^0.4.0-rc.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DraDai/dsh-web-toolkit.git",
+    "directory": "packages/restart"
+  },
+  "homepage": "https://github.com/DraDai/dsh-web-toolkit#readme",
+  "bugs": {
+    "url": "https://github.com/DraDai/dsh-web-toolkit/issues"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

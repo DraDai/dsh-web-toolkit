@@ -1,0 +1,57 @@
+{
+  "name": "@dradai/dsh-web-toolkit",
+  "version": "1.0.0",
+  "description": "Close, restart, and check for updates on DSH Web through three independently toggleable components.",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "restart",
+    "update",
+    "shutdown"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "exports": {
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "packages",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "prepublishOnly": "npm test"
+  },
+  "dependencies": {
+    "@dradai/dsh-web-toolkit-close": "file:./packages/close",
+    "@dradai/dsh-web-toolkit-restart": "file:./packages/restart",
+    "@dradai/dsh-web-toolkit-updater": "file:./packages/updater"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2 || ^0.4.0-rc.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DraDai/dsh-web-toolkit.git"
+  },
+  "homepage": "https://github.com/DraDai/dsh-web-toolkit#readme",
+  "bugs": {
+    "url": "https://github.com/DraDai/dsh-web-toolkit/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
